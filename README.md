@@ -2,6 +2,8 @@
 
 A marketing user turns an event brief into approved, launched (simulated) campaigns for the fictional Connected University.
 
+**Live demo:** https://echo-360.vercel.app (the first request can be slow while the free backend wakes up)
+
 ## Setup
 Needs Node.js and a PostgreSQL database that accepts SSL connections.
 
