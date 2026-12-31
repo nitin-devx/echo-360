@@ -276,13 +276,13 @@ The tests use Vitest.
 
 - Add an optional LLM-based content generation provider.
 - Improve semantic detection of misleading marketing claims.
-- Expand automated frontend and API integration tests.
+- Add frontend tests and more API integration tests.
 - Add more comprehensive asset schema validation.
-- Improve the conversational campaign creation experience.
+- Add the optional plain-language chat flow for planning campaigns.
 
 ## 13. Use of AI Tools
 
-AI-assisted tools were used during development for debugging, implementation assistance, and code review. The application logic, architecture, integration, and testing were reviewed as part of the development process.
+I used Claude as a coding assistant for debugging, writing much of the frontend (styles, drafts, launch and audit screens), backend fixes, extra tests and documentation. I applied the changes step by step and checked them with builds, tests and manual testing.
 
 ---
 
